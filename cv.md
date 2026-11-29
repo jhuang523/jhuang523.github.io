@@ -1,4 +1,4 @@
 ---
 title: cv
-layout: template
+layout: page
 ---
