@@ -1,3 +1,21 @@
-{% for page in site.pages %}
-    <a href={{ page.filename }}>{{ page.title }}</a>
-{% endfor %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ page.title }}</title>
+</head>
+<body>
+  <nav>
+    {% for p in site.pages %}
+      {% if p.title %}
+        <a href="{{ p.url | relative_url }}">{{ p.title }}</a>
+      {% endif %}
+    {% endfor %}
+  </nav>
+
+  <main>
+    {{ content }}
+  </main>
+</body>
+</html>
