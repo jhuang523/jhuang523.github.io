@@ -2,6 +2,13 @@ main:
   - title: "home"
     url: /
   - title: "personal projects"
-    url: /personal_projects/
+    url: /personal-projects/
   - title: "cv"
     url: /cv/
+  - title: "orcID" 
+    url: https://orcid.org/0009-0000-0741-4933
+  - linkedin: "linkedin" 
+    url: www.linkedin.com/in/jenny-huang-01
+
+
+
