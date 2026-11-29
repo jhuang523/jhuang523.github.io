@@ -1,6 +1,6 @@
 ---
 title: home
-layout: template
+layout: page
 --- 
 # Jenny Huang
 
