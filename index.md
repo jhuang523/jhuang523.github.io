@@ -1,7 +1,6 @@
 ---
-title: personal projects
+title: home
 layout: template
-filename: personal_projects.md
 --- 
 # Jenny Huang
 
