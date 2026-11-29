@@ -1,6 +1,6 @@
 ---
 title: personal projects
-layout: page
+layout: single
 ---
 # Currently working on:
 
