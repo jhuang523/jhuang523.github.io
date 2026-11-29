@@ -3,4 +3,4 @@
 source "https://rubygems.org"
 
 gem "jekyll", "~> 4.3"
-gem "hitchens-theme"
+gem "minimal-mistakes-jekyll"
