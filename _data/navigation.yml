@@ -1,0 +1,7 @@
+main:
+  - title: "home"
+    url: /
+  - title: "personal projects"
+    url: /personal_projects/
+  - title: "cv"
+    url: /cv/
